@@ -4,18 +4,20 @@ A personal collection of reusable AI agent skills following the [Agent Skills op
 
 ## 📦 Skills
 
-> Skills will be added here.
+| Skill | Description |
+|-------|-------------|
+| [`full-stack-nextjs`](./full-stack-nextjs/) | Production-ready full-stack Next.js — components, auth, database, API routes, performance & error handling |
 
-## 🚀 Install a skill
+## 🚀 Install
 
 ```bash
-# Install all skills
+# All skills
 npx skills add AyanBiswas/agent-skills
 
-# Install a specific skill only
-npx skills add AyanBiswas/agent-skills --skill <skill-name>
+# One specific skill
+npx skills add AyanBiswas/agent-skills --skill full-stack-nextjs
 
-# List available skills without installing
+# See what's available
 npx skills add AyanBiswas/agent-skills --list
 ```
 
@@ -23,10 +25,10 @@ npx skills add AyanBiswas/agent-skills --list
 
 ```
 skill-name/
-├── SKILL.md        # Required: YAML frontmatter + instructions
-├── scripts/        # Optional: helper scripts
-├── references/     # Optional: detailed docs
-└── assets/         # Optional: templates & data
+├── SKILL.md          # Required: YAML frontmatter + instructions
+├── references/       # Detailed domain docs (loaded on-demand)
+├── scripts/          # Helper scripts
+└── assets/           # Templates & data
 ```
 
 ## 📖 Resources
