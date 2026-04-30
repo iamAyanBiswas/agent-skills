@@ -1,0 +1,18 @@
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/settings.json
+*.swp
+*.swo
+
+# Node (if you ever add validation scripts)
+node_modules/
+.npm
+
+# Don't accidentally commit any local env files
+.env
+.env.local
+
+# Build artifacts
+dist/
+out/
